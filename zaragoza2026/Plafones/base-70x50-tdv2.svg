@@ -1,38 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500mm" height="500mm" viewBox="0 0 500 500" role="img" aria-labelledby="t d">
-<title id="t">Plafón base TDV 1 (izquierda), 50 × 50 cm</title>
-<desc id="d">Plafón blanco de 50 por 50 centímetros. A la izquierda, un círculo marca el sitio del cuenco de piezas. A su derecha, un rectángulo azul marca el sitio de la base LEGO. Un marco azul rodea el tablero. En la esquina inferior izquierda, el número 1 dentro de un círculo y debajo el texto Tangible Data Viz. En la esquina inferior derecha, el símbolo de la a11yConf y debajo la dirección a11yconf.com.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="700mm" height="500mm" viewBox="0 0 700 500" role="img" aria-labelledby="t d">
+<title id="t">Plafón base TDV 2, 70 × 50 cm</title>
+<desc id="d">Plafón de 70 por 50 centímetros, del mismo ancho que el plafón vertical, cuyo diseño continúa. La franja del fondo es turquesa claro y lleva, centradas, las marcas de posición de la base LEGO y, a su derecha, un círculo que marca el sitio del cuenco de piezas. El resto es azul oscuro. En la esquina inferior derecha, el número 2 en un círculo blanco y debajo el texto Tangible Data Viz. En la esquina inferior izquierda, el símbolo de la a11yConf y debajo la dirección a11yconf.com.</desc>
+<defs>
+  <linearGradient id="fondo-grad" x1="330" y1="-105" x2="80" y2="535" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#256493"/><stop offset="1" stop-color="#162B42"/>
+  </linearGradient>
+</defs>
 
-<!-- Unidades: 1 unidad = 1 mm. Lado inferior = lado del público. -->
-<rect id="fondo" width="500" height="500" fill="#FFFFFF"/>
+<!-- Unidades: 1 unidad = 1 mm. Lado superior = lado del plafón vertical. Lado inferior = lado del público. -->
+<rect id="fondo" width="700" height="500" fill="url(#fondo-grad)"/>
 
-<!-- Marco azul de 8 mm en el borde del tablero -->
-<rect id="marco" x="4" y="4" width="492" height="492" fill="none" stroke="#256493" stroke-width="8"/>
+<!-- Franja clara: continúa la banda inferior del plafón vertical -->
+<rect id="banda-torres" width="700" height="200" fill="#B8DEE3"/>
+
+<!-- Guías de colocación de la base LEGO 16x32 (254 × 127 mm), centrada.
+     Las esquinas quedan visibles; el contorno discontinuo queda tapado por la base. -->
+<g id="guias-base-lego" fill="none" stroke="#162B42" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="223" y="40" width="254" height="127" stroke-width="0.4" stroke-dasharray="2 2" opacity="0.6"/>
+  <g stroke-width="0.8">
+    <path d="M220 52V37H235"/>
+    <path d="M465 37H480V52"/>
+    <path d="M480 155V170H465"/>
+    <path d="M235 170H220V155"/>
+  </g>
+</g>
 
 <!-- Sitio del cuenco de piezas: círculo de 120 mm de diámetro -->
-<circle id="cuenco" cx="90" cy="103.5" r="58.5" fill="none" stroke="#256493" stroke-width="3"/>
-
-<!-- Sitio de la base LEGO 16x32 (254 × 127 mm): rectángulo azul de 274 × 147 mm,
-     sobresale 10 mm por cada lado. La línea discontinua marca el contorno real de la base y queda tapada. -->
-<g id="base-lego">
-  <rect x="196" y="30" width="274" height="147" rx="3" fill="#256493"/>
-  <rect x="206" y="40" width="254" height="127" fill="none" stroke="#FFFFFF" stroke-width="0.4" stroke-dasharray="2 2"/>
-</g>
+<circle id="cuenco" cx="588" cy="103.5" r="58.5" fill="none" stroke="#256493" stroke-width="3"/>
 
 <!-- Número de TDV -->
 <g id="numero">
-  <circle cx="55" cy="434" r="30" fill="#162B42"/>
-  <text x="53.8" y="449" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="42" fill="#FFFFFF">1</text>
-  <!-- Texto bajo el número (convertir a trazados antes de imprimir) -->
-  <text x="25" y="475" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="8.6" fill="#162B42">Tangible Data Viz</text>
+  <circle cx="640" cy="434" r="30" fill="#FFFFFF"/>
+  <text x="640" y="449" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="42" fill="#162B42">2</text>
+  <text x="640" y="475" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="8.6" fill="#FFFFFF">Tangible Data Viz</text>
 </g>
 
-<!-- Símbolo a11yConf (versión oscura): 57,6 mm de ancho, margen de 25 mm -->
-<g id="simbolo" transform="translate(417.4 401.2) scale(0.4364)">
+<!-- Símbolo a11yConf (versión para fondo oscuro): 57,6 mm de ancho -->
+<g id="simbolo" transform="translate(31.2 401.2) scale(0.4364)">
 <path d="M72.7321 1C86.2264 1.01232 98.5308 6.53026 107.357 16.5381H107.356C117.728 28.261 122.26 44.7049 120.22 62.7744C119.128 72.476 116.292 81.8817 111.794 90.7275L111.793 90.7285C109.758 94.7235 108.351 97.7712 107.62 100.701C106.898 103.596 106.828 106.41 107.544 109.929V109.93C108.098 112.661 110.102 116.486 112.828 119.796C115.485 123.023 118.641 125.533 121.532 126.171L121.811 126.227L122.482 126.355C125.761 127.022 127.886 128.049 129.187 129.295C130.619 130.666 130.972 132.221 130.852 133.56V133.561C130.717 135.069 129.918 136.41 128.794 137.54C127.668 138.671 126.163 139.648 124.477 140.446C121.107 142.042 116.849 143.003 112.976 143C111.916 142.999 110.876 142.928 109.884 142.786V142.785C104.751 142.054 98.9767 140.221 94.1559 137.076C89.4713 134.02 85.6319 129.686 84.2438 123.888C83.9419 123.801 83.5232 123.721 83.0719 123.721C82.8806 123.721 82.7481 123.736 82.6715 123.749C73.8798 129.558 64.2929 133.196 54.8981 134.257L53.985 134.352C52.3149 134.51 50.634 134.59 48.9899 134.588C35.4978 134.575 23.1857 129.058 14.3463 119.052L14.3453 119.051C3.97269 107.27 -0.561331 90.8285 1.4762 72.8125L1.57581 71.9746C3.75441 54.379 11.947 37.3406 24.6891 23.8984L24.6901 23.8975C37.1567 10.7719 52.434 2.69432 67.7408 1.2373L68.9928 1.13281C70.246 1.04335 71.4989 0.99873 72.7321 1Z" fill="#162B42" stroke="white" stroke-width="2"/>
 <path d="M36.6803 71.6854C29.2287 81.1642 32.2494 96.4821 44.0664 100.824C47.0359 101.915 50.6942 102.516 55.2012 102.613C60.6207 102.733 65.9635 101.933 70.4541 100.375L70.4437 101.784H82.4903C82.5486 99.0304 82.6136 95.5478 82.6811 93.5299L82.7677 92.2465C82.8484 90.0957 82.9357 88.0142 83.019 86.0054L83.0294 85.7848C83.0918 84.3457 83.1514 82.9399 83.2046 81.5708C83.3548 77.7844 83.4335 75.0089 83.4571 72.5654C83.4939 68.5452 83.3705 64.9336 82.9875 61.7174C81.9261 52.805 78.8333 46.9809 71.4125 44.2546C68.4423 43.1631 64.7847 42.562 60.2777 42.4638C54.8582 42.3446 49.5154 43.1448 45.0248 44.7018C43.5705 45.2066 42.2061 45.7886 40.9572 46.446L39.7109 47.1014L43.3311 56.9495L44.8404 56.1612L44.9598 56.0984C48.9336 54.0208 55.0044 52.7486 59.705 53.0583C68.4338 53.6286 70.6444 56.9967 71.1252 61.0646C71.3023 62.5575 71.2459 64.1446 71.1908 65.7232C71.1908 65.7232 69.9852 65.441 68.2469 65.0848C65.4532 64.5126 61.28 63.7465 58.4889 63.6437C53.6591 63.4656 49.0077 63.905 44.9185 65.5458C41.7817 66.8016 38.9795 68.7613 36.6803 71.6854ZM46.9362 78.6742C50.1261 75.3932 55.4741 74.3718 63.7851 75.8358C65.8644 76.2025 67.8559 77.201 70.5519 78.2519C70.5519 78.2519 70.5565 78.7495 70.5637 79.5293C70.5827 81.9113 70.6253 86.9673 70.6398 88.9152L70.5217 88.978C66.5479 91.0562 59.8395 92.8856 55.1488 92.4423C47.358 91.7083 39.8814 85.9262 46.9362 78.6742Z" fill="white"/>
 <path d="M82.8956 41.4206C88.5565 41.4206 93.1456 36.84 93.1456 31.1895C93.1456 25.5389 88.5565 20.9583 82.8956 20.9583C77.2347 20.9583 72.6457 25.5389 72.6457 31.1895C72.6457 36.84 77.2347 41.4206 82.8956 41.4206Z" fill="#5CD3DB"/>
 </g>
-
-<!-- URL bajo el símbolo (convertir a trazados antes de imprimir) -->
-<text id="url" x="446.2" y="475" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="8.6" fill="#162B42">a11yconf.com</text>
+<text id="url" x="60" y="475" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="8.6" fill="#FFFFFF">a11yconf.com</text>
 </svg>
