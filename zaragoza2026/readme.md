@@ -4,6 +4,15 @@ Carpeta de trabajo para diseño y materiales.
 
 Condicionante: Tengo que transportarlo en AVE y el tamaño máximo del equipaje es 85 × 55 × 35 cm.
 
+## Enlaces rápidos
+
+- [Instrucciones para la imprenta](Plafones/imprenta/instruccions-impremta.md): el texto que se envía a la imprenta, en catalán.
+- PDF para imprimir: [base 1](Plafones/imprenta/base-70x50-tdv1.pdf), [base 2](Plafones/imprenta/base-70x50-tdv2.pdf), [vertical 1](Plafones/imprenta/vertical-70x50-tdv1.pdf) y [vertical 2](Plafones/imprenta/vertical-70x50-tdv2.pdf).
+- Diseños en SVG: [base 1](Plafones/base-70x50-tdv1.svg), [base 2](Plafones/base-70x50-tdv2.svg), [vertical 1](Plafones/vertical-70x50-tdv1.svg) y [vertical 2](Plafones/vertical-70x50-tdv2.svg).
+- [Recreación del montaje](Plafones/recreacio-taula.png) sobre la mesa.
+- Carpeta [`Plafones`](Plafones/README.md): índice de todos los archivos de los plafones.
+- Carpeta [`piezas`](piezas/README.md): imágenes de las piezas LEGO del pedido.
+
 ## Piezas Lego
 
 Pedido en [Pick a Brick](https://www.lego.com/es-es/pick-and-build/pick-a-brick?category=4).
@@ -52,26 +61,8 @@ Colores: azul oscuro `#162B42`, azul `#256493`, turquesa `#5CD3DB` y turquesa cl
 
 ## Archivos
 
-En la carpeta [`Plafones`](Plafones/):
-
-| Archivo | Contenido |
-| --- | --- |
-| `base-70x50-tdv1.svg`, `base-70x50-tdv2.svg` | Plafones base. 1 unidad del SVG = 1 mm. |
-| `vertical-70x50-tdv1.svg`, `vertical-70x50-tdv2.svg` | Plafones verticales. 1 unidad del SVG = 1 mm. |
-| `recreacio-taula.svg`, `recreacio-taula.png` | Recreación del montaje sobre la mesa. 1 unidad del SVG = 1 cm. |
-| `imprenta/*.pdf` | Los cuatro plafones listos para imprimir: PDF vectorial a tamaño real, con los textos convertidos a trazados. |
-| `imprenta/instruccions-impremta.md` | Instrucciones para la imprenta (en catalán). |
-
-Los SVG son el original. Si se cambia alguno, hay que regenerar su PDF con Inkscape:
-
-```bash
-/Applications/Inkscape.app/Contents/MacOS/inkscape base-70x50-tdv1.svg \
-  --export-type=pdf \
-  --export-text-to-path \
-  --export-filename=imprenta/base-70x50-tdv1.pdf
-```
-
-La recreación incrusta una copia de los plafones: no se actualiza sola cuando cambia un SVG.
+- [`Plafones`](Plafones/README.md): los cuatro plafones en SVG, la recreación del montaje y, en `Plafones/imprenta`, los PDF y las [instrucciones para la imprenta](Plafones/imprenta/instruccions-impremta.md). Su readme explica también cómo regenerar los PDF.
+- [`piezas`](piezas/README.md): imágenes de las piezas LEGO del pedido.
 
 ## Pendiente
 
