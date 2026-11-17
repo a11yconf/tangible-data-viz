@@ -17,7 +17,9 @@ Característiques dels fitxers:
 
 - PDF vectorial a mida real (escala 1:1).
 - Textos convertits a traçats: no cal cap tipografia.
-- Color en RGB. Si necessiteu CMYK, aviseu-nos i us enviem una altra versió.
+- Format PDF/X-4.
+- Color en CMYK, amb el perfil PSO Coated v3 (FOGRA51) com a condició de sortida. Sense tintes planes.
+- Cobertura màxima de tinta: 240 %.
 - Sense sagnat ni marques de tall: el PDF fa exactament la mida final.
 
 ## Impressió i tall

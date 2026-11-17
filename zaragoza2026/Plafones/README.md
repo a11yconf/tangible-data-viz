@@ -7,7 +7,7 @@ El montaje y el diseño están explicados en el [readme de la edición](../readm
 ## Para la imprenta
 
 - [Instrucciones para la imprenta](imprenta/instruccions-impremta.md): el texto que se envía a la imprenta, en catalán. Explica los archivos, la impresión y el corte, el límite de medidas para el transporte y el soporte de los plafones verticales.
-- PDF listos para imprimir, a tamaño real y con los textos convertidos a trazados:
+- PDF listos para imprimir, a tamaño real, en CMYK (FOGRA51, PDF/X-4) y con los textos convertidos a trazados:
   - [`base-70x50-tdv1.pdf`](imprenta/base-70x50-tdv1.pdf): base del TDV 1.
   - [`base-70x50-tdv2.pdf`](imprenta/base-70x50-tdv2.pdf): base del TDV 2.
   - [`vertical-70x50-tdv1.pdf`](imprenta/vertical-70x50-tdv1.pdf): vertical del TDV 1.
@@ -22,14 +22,13 @@ Los SVG son el original de cada plafón. 1 unidad del SVG = 1 mm.
 | Base, tumbada sobre la mesa | [`base-70x50-tdv1.svg`](base-70x50-tdv1.svg) | [`base-70x50-tdv2.svg`](base-70x50-tdv2.svg) |
 | Vertical, de pie detrás de la base | [`vertical-70x50-tdv1.svg`](vertical-70x50-tdv1.svg) | [`vertical-70x50-tdv2.svg`](vertical-70x50-tdv2.svg) |
 
-Si se cambia un SVG, hay que regenerar su PDF con Inkscape:
+Si se cambia un SVG, hay que regenerar los PDF con [`genera-pdf-imprenta.py`](genera-pdf-imprenta.py):
 
 ```bash
-/Applications/Inkscape.app/Contents/MacOS/inkscape base-70x50-tdv1.svg \
-  --export-type=pdf \
-  --export-text-to-path \
-  --export-filename=imprenta/base-70x50-tdv1.pdf
+uv run genera-pdf-imprenta.py
 ```
+
+El script exporta cada SVG con Inkscape, convierte los colores a CMYK con el perfil PSO Coated v3 (FOGRA51) y guarda los PDF como PDF/X-4, que es lo que pide la imprenta. Necesita Inkscape y [uv](https://docs.astral.sh/uv/). El perfil de color se descarga de eci.org la primera vez.
 
 ## Recreación del montaje
 
